@@ -2,7 +2,7 @@ w=0
 l=0
 d=0
 
-import random #Imports python built in random module ehich can pick random numbers b/w give range
+import random #Imports python built in random module which can pick random numbers b/w give range
 
 j = input("Enter Anything To Start Or 'Stop' To Quit : ").lower()
 
@@ -30,7 +30,7 @@ while j != "stop":
             print("\nYou Won\nAI choosed Rock\n")
             w+=1
 
-    elif a == 2: #If the random number is 1 it means Paper
+    elif a == 2: #If the random number is 2 it means Paper
         if j == "p":
             print("\nDraw\nAI also choosed Paper\n")
             d+=1
@@ -41,7 +41,7 @@ while j != "stop":
             print("\nYou Won\nAI choosed Paper\n")
             w+=1
 
-    elif a == 3: #If the random number is 1 it means Scissor
+    elif a == 3: #If the random number is 3 it means Scissor
         if j == "s":
             print("\nDraw\nAI also choosed Scissor\n")
             d+=1
