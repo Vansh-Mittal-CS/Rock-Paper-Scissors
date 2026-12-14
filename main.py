@@ -20,21 +20,21 @@ sp=pygame.transform.scale(s,(198,143))
 rr=pygame.Rect(329,354,262,191)
 pr=pygame.Rect(617,354,265,191)
 sr=pygame.Rect(913,354,265,191)
-quit_rect=pygame.Rect(1264,0,286,92)
+qr=pygame.Rect(1264,0,286,92)
 chos=["r","p","s"]
 plc=""
 comc=""
-running=True
+run=True
 wc=0
 lc=0
 dc=0
 tgc=0
 f=pygame.font.SysFont("Arial",60)
-while running:
+while run:
     sc.blit(nbg,(0,0))
     for event in pygame.event.get():
         if event.type==pygame.QUIT:
-            running=False
+            run=False
         if event.type==pygame.MOUSEBUTTONDOWN and event.button==1:
             if rr.collidepoint(event.pos):
                 plc="r"
@@ -42,9 +42,8 @@ while running:
                 plc="p"
             elif sr.collidepoint(event.pos):
                 plc="s"
-            elif quit_rect.collidepoint(event.pos):
-                running=False
-                continue
+            elif qr.collidepoint(event.pos):
+                run=False
             else:
                 continue
             comc=random.choice(chos)
